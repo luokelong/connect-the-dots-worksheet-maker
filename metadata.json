@@ -1,0 +1,8 @@
+{
+  "name": "Connect-the-Dots Worksheet Maker",
+  "description": "Customize pictures, number steps, hints & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
